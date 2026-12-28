@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy>=2
+pyjwt
+httpx
+alembic
+paho-mqtt>=2
+amqtt
